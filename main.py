@@ -9,6 +9,9 @@ Stdlib only, deterministic: the same line every run.
 import os
 
 EXCUSE = (
+    # Twist lands on first read: the "fix" (deleting the failing test)
+    # is itself the joke, and the midnight detail (11:58, CI complaint)
+    # makes the still-red build the punchline, not the setup.
     "I fixed the failing test by deleting it at 11:58, and the build is "
     "still red at midnight because the test filed a complaint with the CI."
 )
